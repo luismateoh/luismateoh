@@ -23,13 +23,13 @@
 </p>
 
 <p align="center">
-  <a href="https://cordilleracolombia.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cordillera-dark.webp?v=2" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/cordillera-light.webp?v=2" /><img alt="Cordillera — Open running race calendar for Colombia" src="assets/cards/cordillera-light.webp?v=2" width="49%" /></picture></a>&nbsp;
-  <a href="https://luismateoh.github.io/despiece-vstrom-250/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/vstrom-dark.webp?v=2" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/vstrom-light.webp?v=2" /><img alt="V-Strom 250 SX Parts — Offline-first OEM parts PWA" src="assets/cards/vstrom-light.webp?v=2" width="49%" /></picture></a>
+  <a href="https://cordilleracolombia.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cordillera-dark-v2.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/cordillera-light-v2.webp" /><img alt="Cordillera — Open running race calendar for Colombia" src="assets/cards/cordillera-light-v2.webp" width="49%" /></picture></a>&nbsp;
+  <a href="https://luismateoh.github.io/despiece-vstrom-250/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/vstrom-dark-v2.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/vstrom-light-v2.webp" /><img alt="V-Strom 250 SX Parts — Offline-first OEM parts PWA" src="assets/cards/vstrom-light-v2.webp" width="49%" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://tramo-drab.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tramo-dark.webp?v=2" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/tramo-light.webp?v=2" /><img alt="Tramo — Vehicle maintenance and fuel tracker" src="assets/cards/tramo-light.webp?v=2" width="49%" /></picture></a>&nbsp;
-  <a href="https://orientesalud.co"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/orientesalud-dark.webp?v=2" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/orientesalud-light.webp?v=2" /><img alt="OrienteSalud — Production healthcare web platform" src="assets/cards/orientesalud-light.webp?v=2" width="49%" /></picture></a>
+  <a href="https://tramo-drab.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tramo-dark-v2.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/tramo-light-v2.webp" /><img alt="Tramo — Vehicle maintenance and fuel tracker" src="assets/cards/tramo-light-v2.webp" width="49%" /></picture></a>&nbsp;
+  <a href="https://orientesalud.co"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/orientesalud-dark-v2.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/orientesalud-light-v2.webp" /><img alt="OrienteSalud — Production healthcare web platform" src="assets/cards/orientesalud-light-v2.webp" width="49%" /></picture></a>
 </p>
 
 <p>
@@ -45,9 +45,9 @@
 <p>
   <a href="https://github.com/luismateoh/colombia-travel-level-map">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/colombia-map-dark.webp?v=2" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/colombia-map-light.webp?v=2" />
-      <img alt="Colombia Travel Level Map — Interactive Svelte travel tracker" src="assets/cards/colombia-map-light.webp?v=2" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/colombia-map-dark-v2.webp" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/colombia-map-light-v2.webp" />
+      <img alt="Colombia Travel Level Map — Interactive Svelte travel tracker" src="assets/cards/colombia-map-light-v2.webp" width="100%" />
     </picture>
   </a>
 </p>
