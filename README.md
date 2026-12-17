@@ -1,105 +1,81 @@
-<!--
-### Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+  <img alt="Luis Mateo Hincapié — Software Engineer from Colombia" src="assets/hero-light.svg" width="100%" />
+</picture>
 
-**luismateoh/luismateoh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Currently building
 
-Here are some ideas to get you started:
+- Scaling **[Cordillera](https://cordilleracolombia.vercel.app)**, an open directory of 400+ road & trail running races across Colombia.
+- Crafting offline-first web tools for travel and motorcycles (**Pasaporte de Antioquia**, **V-Strom 250 SX Parts**, **Tramo**).
+- Exploring AI-assisted developer workflows and custom Garmin Connect IQ watchfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### Selected work
 
-# Luis Mateo Hincapié Martínez
-/loo·ees ma·te·o/
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://luismateoh.github.io/pasaporte-antioquia/">
+        <img src="assets/projects/pasaporte-antioquia.png" alt="Pasaporte de Antioquia" width="100%" />
+      </a>
+      <br />
+      <strong>Pasaporte de Antioquia</strong><br />
+      Interactive traveler passport with 125 illustrated stamps across Antioquia's municipalities.<br />
+      <sub><a href="https://luismateoh.github.io/pasaporte-antioquia/">Live app ↗</a> · <a href="https://github.com/luismateoh/pasaporte-antioquia">Source</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cordilleracolombia.vercel.app">
+        <img src="assets/projects/cordillera.png" alt="Cordillera" width="100%" />
+      </a>
+      <br />
+      <strong>Cordillera</strong><br />
+      Open calendar of 400+ athletics and trail running events across Colombia.<br />
+      <sub><a href="https://cordilleracolombia.vercel.app">Live app ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://luismateoh.github.io/despiece-vstrom-250/">
+        <img src="assets/projects/despiece-vstrom.png" alt="V-Strom 250 SX Parts Catalog" width="100%" />
+      </a>
+      <br />
+      <strong>V-Strom 250 SX Parts</strong><br />
+      Offline-first PWA with 74 exploded diagrams and 1,083 searchable OEM parts.<br />
+      <sub><a href="https://luismateoh.github.io/despiece-vstrom-250/">Live app ↗</a> · <a href="https://github.com/luismateoh/despiece-vstrom-250">Source</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tramo-drab.vercel.app">
+        <img src="assets/projects/tramo.png" alt="Tramo" width="100%" />
+      </a>
+      <br />
+      <strong>Tramo</strong><br />
+      Vehicle maintenance, fuel, and document tracker built for everyday riders.<br />
+      <sub><a href="https://tramo-drab.vercel.app">Live app ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/luismateoh/colombia-travel-level-map">
+        <img src="assets/projects/colombia-map.png" alt="Colombia Travel Level Map" width="100%" />
+      </a>
+      <br />
+      <strong>Colombia Travel Level Map</strong><br />
+      Interactive Svelte map to score and export visited departments across Colombia.<br />
+      <sub><a href="https://github.com/luismateoh/colombia-travel-level-map">Source ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://orientesalud.co">
+        <img src="assets/projects/orientesalud.png" alt="OrienteSalud" width="100%" />
+      </a>
+      <br />
+      <strong>OrienteSalud</strong><br />
+      Production web platform for a healthcare provider in eastern Antioquia.<br />
+      <sub><a href="https://orientesalud.co">Live site ↗</a></sub>
+    </td>
+  </tr>
+</table>
 
-I'm a Java Developer passionate about backend architecture, clean code, and building efficient, scalable software.  
-I enjoy exploring new frameworks, improving performance, and learning how complex systems work.
+### Open source & stack
 
-🏠 [luis-mateo.dev](https://your-website.com)  
-📫 [luis.mateo@example.com](mailto:luis.mateo@example.com)  
-💼 [LinkedIn](https://linkedin.com/in/your-profile)  
-🐦 [@yourhandle](https://twitter.com/yourhandle)  
-
----
-
-## 👷 Check out what I'm currently working on
-- [luismateoh/event-manager](https://github.com/luismateoh/event-manager) – Event scheduling and tracking app in Spring Boot.
-- [luismateoh/java-utils](https://github.com/luismateoh/java-utils) – Collection of useful Java helper libraries.
-- [luismateoh/dockerized-api](https://github.com/luismateoh/dockerized-api) – Java API fully containerized with Docker & Docker Compose.
-
----
-
-## 🌱 My latest projects
-- [luismateoh/microservices-demo](https://github.com/luismateoh/microservices-demo) – Microservices with Spring Cloud.
-- [luismateoh/spring-security-jwt](https://github.com/luismateoh/spring-security-jwt) – JWT authentication with Spring Security.
-- [luismateoh/react-dashboard](https://github.com/luismateoh/react-dashboard) – Frontend dashboard consuming a Java backend API.
-
----
-
-## 🔨 My recent Pull Requests
-- fix: NPE on user service init – [luismateoh/event-manager](https://github.com/luismateoh/event-manager/pull/12)
-- refactor: use records instead of DTO classes – [luismateoh/java-utils](https://github.com/luismateoh/java-utils/pull/5)
-- feat: add caching layer with Redis – [luismateoh/microservices-demo](https://github.com/luismateoh/microservices-demo/pull/8)
-
----
-
-## 🔭 Latest releases I've contributed to
-- [luismateoh/java-utils v1.2.0](https://github.com/luismateoh/java-utils/releases/tag/v1.2.0)
-- [luismateoh/event-manager v0.9.0](https://github.com/luismateoh/event-manager/releases/tag/v0.9.0)
-
-
--->
-
-## 🌱 My latest projects
-
-- **[Aldebaran](https://github.com/luismateoh/Aldebaran)**  
-  Modern platform built with Next.js 14 and Firebase to promote athletic events in Colombia. Includes admin panel, comments, light/dark mode, PWA, and more.
-
-- **[Colombia Travel Level Map](https://github.com/luismateoh/colombia-travel-level-map)**  
-  Interactive map of Colombia (built with Svelte) to mark departments based on your travel experience: planned, visited, or lived.
-
-- **[OrienteSalud Webpage](https://orientesalud.co)**  
-  Official website for OrienteSalud, a healthcare service provider in eastern Antioquia. Features appointment scheduling, service catalog, and contact integrations.
-
-- **[Altair URL Shortener](https://github.com/luismateoh/Altair-url-shortener)**  
-  Service for shortening long URLs, generating unique aliases and QR codes for short links.
-
-- **[Meeting Room Booking](https://github.com/luismateoh/Meeting-Room-Booking-1)**  
-  RESTful API built with Spring Boot for meeting room reservations, using JPA for persistence.
-
-- **[Art App](https://github.com/luismateoh/Art-App)**  
-  Flutter-based art application developed during a coding dojo.
-
-- **[Antares](https://github.com/luismateoh/Antares)**  
-  Example of a machine learning model deployed in a production-ready environment.
-
-- **[Sirio Syntax Analyzer](https://github.com/luismateoh/Sirio-Analizador-Sintactico)**  
-  Syntax analyzer implemented in Dart as part of a language theory project.
-
-- **[Web Scraper Ragged](https://github.com/luismateoh/Web-Scraper-Ragged)**  
-  Educational web scraper extracting products from ragged.com.co.
-
-- **[Blood Cell Classification](https://github.com/luismateoh/blood-cell-classification)**  
-  Machine learning project for classifying blood cell images.
-
-- **[Pendulum Analysis](https://github.com/luismateoh/pendulum-analysis)**  
-  Physics experiment analysis using OpenCV to track pendulum movement.
-
----
-
-## 🔭 Latest releases I've contributed to
-
-- **[tradukisto – allegro](https://github.com/allegro/tradukisto)**  
-  Java library for internationalization that converts numbers into their word representation.
-
-- **[programming-principles – webpro](https://github.com/webpro/programming-principles)**  
-  Curated list of categorized programming principles and design guidelines.
-
-- **[java-design-patterns – iluwatar](https://github.com/iluwatar/java-design-patterns)**  
-  Popular collection of design patterns implemented in Java.
-
+- **Contributions:** [allegro/tradukisto](https://github.com/allegro/tradukisto) · [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) · [webpro/programming-principles](https://github.com/webpro/programming-principles)
+- **Core stack:** `Java` · `Spring Boot` · `TypeScript` · `Next.js` · `Svelte` · `Astro` · `Python` · `Firebase`
