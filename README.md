@@ -8,7 +8,7 @@
 
 - Scaling **[Cordillera](https://cordilleracolombia.vercel.app)**, an open directory of 400+ road & trail running races across Colombia.
 - Crafting offline-first web tools for travel and motorcycles (**Pasaporte de Antioquia**, **V-Strom 250 SX Parts**, **Tramo**).
-- Exploring AI-assisted developer workflows and custom Garmin Connect IQ watchfaces.
+- Exploring AI-assisted developer workflows and publishing custom [Garmin Connect IQ](https://apps.garmin.com/developer/efee5e6e-e680-4194-a578-f799c28192ba/apps) watch faces & apps.
 
 ### Selected work
 
@@ -30,6 +30,16 @@
 <p align="center">
   <a href="https://tramo-drab.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tramo-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/tramo-light.webp" /><img alt="Tramo — Vehicle maintenance and fuel tracker" src="assets/cards/tramo-light.webp" width="49%" /></picture></a>&nbsp;
   <a href="https://orientesalud.co"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/orientesalud-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/orientesalud-light.webp" /><img alt="OrienteSalud — Production healthcare web platform" src="assets/cards/orientesalud-light.webp" width="49%" /></picture></a>
+</p>
+
+<p>
+  <a href="https://apps.garmin.com/developer/efee5e6e-e680-4194-a578-f799c28192ba/apps">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/garmin-dark.webp" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/garmin-light.webp" />
+      <img alt="Garmin Connect IQ Apps — Chigüi, Wristlings, Rodada & Gym" src="assets/cards/garmin-light.webp" width="100%" />
+    </picture>
+  </a>
 </p>
 
 <p>
@@ -57,4 +67,4 @@
 ### Open source & stack
 
 - **Contributions:** [allegro/tradukisto](https://github.com/allegro/tradukisto) · [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) · [webpro/programming-principles](https://github.com/webpro/programming-principles)
-- **Core stack:** `Java` · `Spring Boot` · `TypeScript` · `Next.js` · `Svelte` · `Astro` · `Python` · `Firebase`
+- **Core stack:** `Java` · `Spring Boot` · `TypeScript` · `Next.js` · `Svelte` · `Astro` · `Python` · `Monkey C` · `Firebase`
